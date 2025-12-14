@@ -1,0 +1,40 @@
+body{
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+
+.btn{
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 20px;
+    border: none;
+    margin-left: 20px;
+    position: fixed;
+    font-family: "Caveat", cursive;
+    background-color: #FF8F8F;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: #f95858;
+}
+
+.par{
+   margin-left: 40%;
+   font-size: 20px;
+}
+
+.img{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: 30px;
+    bottom: 50px;
+}
